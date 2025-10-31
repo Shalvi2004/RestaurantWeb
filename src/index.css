@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@keyframes constant-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-constant-spin {
+  animation: constant-spin 10s linear infinite; /* You can adjust the 10s for speed */
+}
